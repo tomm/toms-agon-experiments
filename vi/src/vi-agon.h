@@ -6,7 +6,7 @@
 #include "agon-vkey.h"
 #include "agon-dirent.h"
 
-#define VI_VER "Agon vi v1.08 is based on Busybox vi"
+#define VI_VER "Agon vi v1.09 is based on Busybox vi"
 
 #define KEYCODE_UP (VK_UP << 8)
 #define KEYCODE_RIGHT (VK_RIGHT << 8)
